@@ -71,7 +71,7 @@ export const PROFILE = {
   email: 'yanepallideepthi@gmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/sathya-deepthi-yanepalli/',
   photoUrl: new URL('../assets/images/sathya_obsidian_studio_portrait_1795754549719.jpg', import.meta.url).href,
-  resumePdfUrl: '/assets/aistudio/sathya_yanepalli_resume_eff62a34.pdf',
+  resumePdfUrl: `${import.meta.env.BASE_URL}assets/aistudio/sathya_yanepalli_resume_eff62a34.pdf`,
   summary:
     'Technical program and product owner who turns AI infrastructure and supply chain platforms into shipped, reliable products. Runs programs across ML, platform, SRE, security, and finance teams, from capacity plans and launch gates to the metrics that prove a launch worked. Computer science background, comfortable in architecture reviews.',
   shortHeroBio:
